@@ -31,7 +31,7 @@ Outil de durcissement Linux en bash pur. Audite l'état réel de votre serveur, 
 
 ```bash
 # Télécharger le script
-curl -fsSL https://raw.githubusercontent.com/yourname/hardctl/main/hardctl.sh -o hardctl.sh
+curl -fsSL https://raw.githubusercontent.com/jonas52/hardctl/main/hardctl.sh -o hardctl.sh
 
 # Premier audit recommandé (aucune modification)
 sudo bash hardctl.sh -c -r html
